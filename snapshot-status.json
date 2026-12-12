@@ -1,10 +1,10 @@
 {
   "version": 1,
   "result": "failed",
-  "lastCheckedAt": "2026-12-12T17:38:41.186Z",
-  "lastFailureAt": "2026-12-12T17:38:41.186Z",
+  "lastCheckedAt": "2026-12-12T17:49:25.954Z",
+  "lastFailureAt": "2026-12-12T17:49:25.954Z",
   "snapshotGeneratedAt": "2026-12-12T16:56:45.139Z",
   "sourceTimestamp": "2026-12-10T05:31:49.1Z",
   "error": "buy detail rows are missing despite a positive source headline.",
-  "runUrl": "https://github.com/aftabz-lab/Pricing-control-dashboard-Shwapno/actions/runs/49004524237"
+  "runUrl": "https://github.com/aftabz-lab/Pricing-control-dashboard-Shwapno/actions/runs/49005550654"
 }
