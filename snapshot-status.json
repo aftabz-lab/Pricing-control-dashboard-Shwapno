@@ -1,13 +1,13 @@
 {
   "version": 1,
   "result": "updated",
-  "lastCheckedAt": "2026-12-31T05:37:33.594Z",
+  "lastCheckedAt": "2026-12-31T05:44:56.421Z",
   "sourceTimestamp": "2026-12-30T06:49:37.29Z",
-  "snapshotGeneratedAt": "2026-12-31T05:37:33.594Z",
+  "snapshotGeneratedAt": "2026-12-31T05:44:56.421Z",
   "sourceReport": "https://app.powerbi.com/view?r=eyJrIjoiNzVlZjhiODktMzJjYy00MmU0LTg2OWQtN2Y2ODhiZTA5ODA3IiwidCI6IjNjZDA3OTg4LTUyNjMtNDA2NC1hZDU1LWU5NTZhYjNkZDExNyIsImMiOjEwfQ%3D%3D",
   "sourceIncidents": {
     "buy": 492,
-    "sale": 415
+    "sale": 427
   },
   "hierarchyUpdatedAt": "2026-12-13T08:05:50.939Z"
 }
